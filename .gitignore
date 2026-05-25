@@ -1,0 +1,26 @@
+# Java/Maven
+/backend/target/
+/backend/.mvn/
+/backend/mvnw
+/backend/mvnw.cmd
+
+# Python
+/ai-service/.venv/
+/ai-service/__pycache__/
+/ai-service/*.pyc
+
+# Docker
+**/docker-compose.override.yml
+**/docker-compose*.local.yml
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Grafana
+/grafana/data/
+/grafana/plugins/
+
+# Logs
+*.log
