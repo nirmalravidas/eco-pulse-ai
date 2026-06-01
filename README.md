@@ -234,16 +234,6 @@ EcoPulse-AI/
 
 ---
 
-## Resume Messaging
-
-Use these bullets for your resume or LinkedIn profile:
-
-- Built an AI-powered climate analytics platform using Spring Boot, FastAPI, PostgreSQL, Redis, Prometheus, Grafana, and Docker Compose.
-- Implemented JWT authentication with refresh tokens, dataset ingestion, CSV/Excel parsing, AI integration, and monitoring.
-- Added observability and alerting via Prometheus, Grafana dashboards, and Alertmanager.
-
----
-
 ## Future Improvements
 
 Potential enhancements:
